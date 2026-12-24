@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Saffron Atelier — Contemporary Indian kitchen, Chennai</title>
+    <meta name="description" content="Saffron Atelier is a contemporary Indian restaurant in Nungambakkam, Chennai. View the menu, gallery, and send a table enquiry.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="site-header">
+      <a class="logo" href="#home">Saffron Atelier</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        Menu
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-small" href="#contact">Reserve</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Nungambakkam, Chennai</p>
+          <h1 id="hero-title">Fire, spice, and a long evening.</h1>
+          <p class="lede">Contemporary Indian cooking in a quiet dining room on Khader Nawaz Khan Road. Seasonal plates, a short wine list, and time to linger.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#menu">View menu</a>
+            <a class="btn btn-outline" id="hero-whatsapp" href="#contact" aria-haspopup="dialog">WhatsApp us</a>
+          </div>
+          <p class="hero-meta">Tuesday–Sunday, 12:00–15:00 and 19:00–23:00 · Closed Monday</p>
+        </div>
+        <figure class="hero-figure">
+          <img src="assets/images/hero.jpg" alt="A plated dish being set down on a dining table" width="1200" height="1500">
+        </figure>
+      </section>
+
+      <section class="highlights" aria-label="Highlights">
+        <ul class="highlight-list">
+          <li>
+            <h2>Seasonal tasting menu</h2>
+            <p>Five courses that change with the market. Tell us about the table when you enquire.</p>
+          </li>
+          <li>
+            <h2>Chef’s table</h2>
+            <p>Eight seats beside the tandoor. One seating each evening, booked through the contact form.</p>
+          </li>
+          <li>
+            <h2>Private dining</h2>
+            <p>A room for twelve, set for birthdays and long lunches. Ask us about the weekday menu.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="menu-section band" id="menu" aria-labelledby="menu-title">
+        <div class="section-heading">
+          <p class="eyebrow">The menu</p>
+          <h2 id="menu-title">A short card, cooked to order.</h2>
+          <p>Prices are in rupees. Vegetarian plates are marked. The kitchen can talk through spice levels when you arrive.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Filter menu by category">
+          <button type="button" class="filter is-active" data-filter="All">All</button>
+          <button type="button" class="filter" data-filter="Starters">Starters</button>
+          <button type="button" class="filter" data-filter="Mains">Mains</button>
+          <button type="button" class="filter" data-filter="Desserts">Desserts</button>
+          <button type="button" class="filter" data-filter="Drinks">Drinks</button>
+        </div>
+        <div class="menu-grid" id="menu-grid" aria-live="polite">
+          <p>The menu appears here when JavaScript is available.</p>
+        </div>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div class="about-copy">
+          <p class="eyebrow">About</p>
+          <h2 id="about-title">A neighbourhood kitchen with a slower pace.</h2>
+          <p>Saffron Atelier opened in 2016, when chef Meera Krishnan moved the family recipes out of a home kitchen and onto a wood fire. The food is contemporary Indian: familiar spices, fewer dishes, and sauces finished to order.</p>
+          <p>We cook for the room in front of us. Lunch is bright and short. Dinner takes its time. Nothing on the card is meant to be rushed.</p>
+          <blockquote>
+            <p>“The gravy should taste of the pan it was finished in, not of a pot that has been waiting.”</p>
+            <footer>Meera Krishnan, chef</footer>
+          </blockquote>
+        </div>
+        <dl class="facts">
+          <div>
+            <dt>Opened</dt>
+            <dd>2016</dd>
+          </div>
+          <div>
+            <dt>Seats</dt>
+            <dd>48</dd>
+          </div>
+          <div>
+            <dt>Neighbourhood</dt>
+            <dd>Nungambakkam</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="gallery band" id="gallery" aria-labelledby="gallery-title">
+        <div class="section-heading">
+          <p class="eyebrow">Gallery</p>
+          <h2 id="gallery-title">The room, the fire, the plate.</h2>
+        </div>
+        <ul class="gallery-grid">
+          <li>
+            <button type="button" class="gallery-item" data-full="assets/images/gallery-1.jpg" data-caption="Roasted spices ground to order each morning" aria-label="Roasted spices ground to order each morning">
+              <img src="assets/images/gallery-1.jpg" alt="A brass bowl of roasted whole spices" width="800" height="1000">
+            </button>
+          </li>
+          <li>
+            <button type="button" class="gallery-item" data-full="assets/images/gallery-2.jpg" data-caption="Vegetable curry and rice, finished with cream and coriander" aria-label="Vegetable curry and rice, finished with cream and coriander">
+              <img src="assets/images/gallery-2.jpg" alt="Vegetable curry and rice served in steel bowls" width="800" height="1000">
+            </button>
+          </li>
+          <li>
+            <button type="button" class="gallery-item" data-full="assets/images/gallery-3.jpg" data-caption="Naan blistered in the pan, served with curry" aria-label="Naan blistered in the pan, served with curry">
+              <img src="assets/images/gallery-3.jpg" alt="Naan and a spiced curry on a white plate" width="800" height="1000">
+            </button>
+          </li>
+          <li>
+            <button type="button" class="gallery-item" data-full="assets/images/gallery-4.jpg" data-caption="The dining room, set for service" aria-label="The dining room, set for service">
+              <img src="assets/images/gallery-4.jpg" alt="A dining room with tables set for service" width="800" height="1000">
+            </button>
+          </li>
+          <li>
+            <button type="button" class="gallery-item" data-full="assets/images/gallery-5.jpg" data-caption="A cold cream dessert to close the meal" aria-label="A cold cream dessert to close the meal">
+              <img src="assets/images/gallery-5.jpg" alt="Glass jars of cream dessert topped with strawberries" width="800" height="1000">
+            </button>
+          </li>
+          <li>
+            <button type="button" class="gallery-item" data-full="assets/images/gallery-6.jpg" data-caption="Lime and mint cooler from the drinks card" aria-label="Lime and mint cooler from the drinks card">
+              <img src="assets/images/gallery-6.jpg" alt="A tall lime and mint cooler with ice" width="800" height="1000">
+            </button>
+          </li>
+        </ul>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="contact-details">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Ask about a table.</h2>
+          <address>
+            28, Khader Nawaz Khan Road<br>
+            Nungambakkam, Chennai, Tamil Nadu
+          </address>
+          <p>Tuesday–Sunday<br>12:00–15:00 and 19:00–23:00<br>Closed Monday</p>
+          <p>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=28%20Khader%20Nawaz%20Khan%20Road%20Nungambakkam%20Chennai%20Tamil%20Nadu" rel="noopener noreferrer">Open the address in Google Maps</a>
+          </p>
+        </div>
+
+        <div class="contact-form-wrap">
+          <form id="enquiry-form" novalidate>
+            <div class="field">
+              <label for="guest-name">Name</label>
+              <input id="guest-name" name="name" type="text" autocomplete="name" required aria-describedby="name-error">
+              <p class="field-error" id="name-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="guest-phone">Phone</label>
+              <input id="guest-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" required aria-describedby="phone-error">
+              <p class="field-error" id="phone-error" hidden></p>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="guest-date">Date</label>
+                <input id="guest-date" name="date" type="date" required aria-describedby="date-error">
+                <p class="field-error" id="date-error" hidden></p>
+              </div>
+              <div class="field">
+                <label for="guest-party">Party size</label>
+                <input id="guest-party" name="party" type="number" min="1" max="20" value="2" required aria-describedby="party-error">
+                <p class="field-error" id="party-error" hidden></p>
+              </div>
+            </div>
+            <div class="field">
+              <label for="guest-message">Message <span class="optional">(optional)</span></label>
+              <textarea id="guest-message" name="message" rows="4"></textarea>
+            </div>
+            <button class="btn" type="submit">Check enquiry</button>
+          </form>
+
+          <div class="form-success" id="form-success" hidden>
+            <p id="success-text"></p>
+            <a class="btn" id="success-whatsapp" href="#contact" aria-haspopup="dialog">Continue on WhatsApp</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-brand">
+        <p class="logo">Saffron Atelier</p>
+        <p>28, Khader Nawaz Khan Road, Nungambakkam, Chennai, Tamil Nadu</p>
+        <p>Tuesday–Sunday, 12:00–15:00 and 19:00–23:00. Closed Monday.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <p class="photo-credit">Photos from Unsplash.</p>
+    </footer>
+
+    <a class="whatsapp" id="whatsapp-float" href="#contact" aria-label="WhatsApp enquiry (demo)" aria-haspopup="dialog">
+      WhatsApp
+    </a>
+
+    <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-caption">
+      <button class="lightbox-close" type="button">Close</button>
+      <img id="lightbox-image" alt="" width="1200" height="1500">
+      <p id="lightbox-caption"></p>
+    </dialog>
+
+    <dialog id="whatsapp-demo" aria-labelledby="whatsapp-demo-text" style="max-width: min(90vw, 26rem); padding: 1.5rem; border: 0; border-radius: 12px; text-align: center">
+      <form method="dialog">
+        <p id="whatsapp-demo-text">Demo website — WhatsApp integration will be configured for the restaurant owner.</p>
+        <button class="btn" type="submit">Close</button>
+      </form>
+    </dialog>
+
+    <script src="js/menu-data.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
